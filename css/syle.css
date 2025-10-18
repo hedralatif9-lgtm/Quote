@@ -1,0 +1,9 @@
+body {
+    font-family: "prompt";
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: none;
+    border-color: cadetblue !important;
+}
